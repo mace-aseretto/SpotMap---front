@@ -1,9 +1,13 @@
+import { useState, useEffect } from "react";
+
 import Header from "./componentes/Header/Header";
-import Footer from "./componentes/Footer/Footer"
-import "./App.css";
-import { useState } from "react";
 import SearchBar from "./componentes/SearchBar/SearchBar";
 import Filters from "./componentes/Filters/Filters";
+import SpotList from "./componentes/SpotList/SpotList";
+import Favorites from "./componentes/Favorites/Favorites";
+import Footer from "./componentes/Footer/Footer";
+
+import "./App.css";
 
 function App() {
 
@@ -11,7 +15,33 @@ function App() {
     const [filter, setFilter] = useState("");
     const [spots, setSpots] = useState([]);
 
+    const [favorites, setFavorites] = useState(() => {
+        const savedFavorites = localStorage.getItem("favorites");
+
+        return savedFavorites ? JSON.parse(savedFavorites) : [];
+    });
+
+    useEffect(() => {
+        localStorage.setItem("favorites", JSON.stringify(favorites));
+    }, [favorites]);
+
     const types = [...new Set(spots.map((spot) => spot.type))];
+
+    function toggleFavorite(spot) {
+        setFavorites((previousFavorites) => {
+            const exists = previousFavorites.some(
+                (favorite) => favorite._id === spot._id
+            );
+
+            if (exists) {
+                return previousFavorites.filter(
+                    (favorite) => favorite._id !== spot._id
+                );
+            }
+
+            return [...previousFavorites, spot];
+        });
+    }
 
     return (
         <>
@@ -28,10 +58,20 @@ function App() {
                 types={types}
             />
 
+            <SpotList
+                spots={spots}
+                favorites={favorites}
+                onToggleFavorite={toggleFavorite}
+            />
+
+            <Favorites
+                favorites={favorites}
+                onToggleFavorite={toggleFavorite}
+            />
+
             <Footer />
         </>
     );
 }
 
 export default App;
-
