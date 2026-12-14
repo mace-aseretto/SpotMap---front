@@ -29,9 +29,13 @@ function App() {
 
     const types = [...new Set(spots.map((spot) => spot.category))];
 
-const filteredSpots = spots.filter((spot) =>
-    spot.name.toLowerCase().includes(search.toLowerCase())
-);
+const filteredSpots = spots.filter((spot) => {
+    const matchesSearch = spot.name.toLowerCase().includes(search.toLowerCase());
+
+    const matchesCategory = filter === "" || spot.category === filter;
+
+    return matchesSearch && matchesCategory;
+});
 useEffect(() => {
     async function loadSpots() {
         try {
