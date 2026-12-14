@@ -1,5 +1,5 @@
 import SpotCard from "../SpotCard/SpotCard";
-import "./SpotList.css";
+import "./Spotlist.css";
 
 function SpotList({ spots, favorites, onToggleFavorite }) {
     return (
