@@ -27,9 +27,11 @@ function App() {
         localStorage.setItem("favorites", JSON.stringify(favorites));
     }, [favorites]);
 
-    const types = [...new Set(spots.map((spot) => spot.type))];
+    const types = [...new Set(spots.map((spot) => spot.category))];
 
-
+const filteredSpots = spots.filter((spot) =>
+    spot.name.toLowerCase().includes(search.toLowerCase())
+);
 useEffect(() => {
     async function loadSpots() {
         try {
@@ -76,7 +78,7 @@ useEffect(() => {
             />
 
             <SpotList
-                spots={spots}
+                spots={filteredSpots}
                 favorites={favorites}
                 onToggleFavorite={toggleFavorite}
             />
