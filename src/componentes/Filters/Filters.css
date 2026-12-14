@@ -1,0 +1,29 @@
+.filters {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px 24px 32px;
+}
+
+.filters label {
+    color: #fffaf0;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.filters select {
+    padding: 12px 24px;
+    background-color: #fffaf0;
+    color: #2b2118;
+    border: 1px solid #654321;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.filters select:focus {
+    outline: 2px solid #808000;
+    outline-offset: 3px;
+}
