@@ -1,0 +1,74 @@
+.spot-card {
+    background-color: #fffaf0;
+    color: #2b2118;
+    overflow: hidden;
+}
+
+.spot-image {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    background-color: #292929;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.spot-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.spot-info {
+    padding: 24px;
+}
+
+.spot-info h2 {
+    font-size: 1.8rem;
+    margin: 0 0 10px;
+}
+
+.spot-info span {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #654321;
+}
+
+.spot-info p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.favorite-button {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    border-radius: 50%;
+
+    color: #ffffff;
+    font-size: 30px;
+    cursor: pointer;
+
+    transition: color 0.2s, transform 0.2s;
+}
+
+.favorite-button[aria-pressed="true"] {
+    color: #e63946;
+}
+
+.favorite-button:hover {
+    transform: scale(1.1);
+}

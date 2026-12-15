@@ -1,0 +1,182 @@
+[{
+  "_id": {
+    "$oid": "6b207319ef1cbe9c6d750a97"
+  },
+  "name": "La Kantera Skatepark",
+  "description": "Outdoor skatepark with concrete bowls and transitions.",
+  "location": "Getxo, Bizkaia",
+  "category": "skatepark",
+  "image": "/spots/lakantera.jpg",
+  "createdBy": {
+    "$oid": "6b0ca416657e28c69d1aac4f"
+  },
+  "createdAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b207319ef1cbe9c6d750a98"
+  },
+  "name": "Sagüés Skatepark",
+  "description": "Outdoor skateboarding area near the coast.",
+  "location": "San Sebastián, Gipuzkoa",
+  "category": "skatepark",
+  "image": "/spots/sagues.jpeg",
+  "createdBy": {
+    "$oid": "6b0ca416657e28c69d1aac4f"
+  },
+  "createdAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b207319ef1cbe9c6d750a99"
+  },
+  "name": "Leioa Skatepark",
+  "description": "Outdoor concrete skatepark with rails, ramps and street obstacles.",
+  "location": "Leioa, Bizkaia",
+  "category": "skatepark",
+  "image": "/spots/leioa.jpeg",
+  "createdBy": {
+    "$oid": "6b0ca416657e28c69d1aac4f"
+  },
+  "createdAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b207319ef1cbe9c6d750a9a"
+  },
+  "name": "Santa Lucía Skatepark",
+  "description": "Outdoor concrete skateboarding facility.",
+  "location": "Vitoria-Gasteiz, Álava",
+  "category": "skatepark",
+  "image": "/spots/santalucia.jpg",
+  "createdBy": {
+    "$oid": "6b0ca416657e28c69d1aac4f"
+  },
+  "createdAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b207319ef1cbe9c6d750a9b"
+  },
+  "name": "Skate Ágora",
+  "description": "Professional street skatepark with stairs, rails and banks.",
+  "location": "Badalona, Barcelona",
+  "category": "skatepark",
+  "image": "https://www.skateagora.com/wp-content/uploads/2022/07/IMG_1218-1965x1310.jpg",
+  "createdBy": {
+    "$oid": "6b0ca416657e28c69d1aac4f"
+  },
+  "createdAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b207319ef1cbe9c6d750a9c"
+  },
+  "name": "Via Favència Skatepark",
+  "description": "Outdoor skateboarding facility in Barcelona.",
+  "location": "Barcelona, Cataluña",
+  "category": "skatepark",
+  "image": "/spots/bcn.jpg",
+  "createdBy": {
+    "$oid": "6b0ca416657e28c69d1aac4f"
+  },
+  "createdAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b207319ef1cbe9c6d750a9d"
+  },
+  "name": "Madrid Río Skatepark",
+  "description": "Outdoor skatepark located in the Madrid Río recreational area.",
+  "location": "Madrid",
+  "category": "skatepark",
+  "image": "/spots/madridrio.jpg",
+  "createdBy": {
+    "$oid": "6b0ca416657e28c69d1aac4f"
+  },
+  "createdAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-14T22:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b207b66ef1cbe9c6d750aa7"
+  },
+  "name": "Plaza Euskadi",
+  "description": "Urban plaza popular with local street skateboarders.",
+  "location": "Abando, Bilbao, Bizkaia",
+  "category": "street",
+  "image": "/spots/plazaeuskadi.jpg",
+  "createdBy": {
+    "$oid": "6b0ca416657e28c69d1aac4f"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b207b66ef1cbe9c6d750aa9"
+  },
+  "name": "Ametzola Park",
+  "description": "Urban skate spot with benches for grinds and slides.",
+  "location": "Ametzola, Bilbao, Bizkaia",
+  "category": "street",
+  "image": "/spots/ame.jpg",
+  "createdBy": {
+    "$oid": "6b0ca416657e28c69d1aac4f"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b207b66ef1cbe9c6d750aac"
+  },
+  "name": "EMB Embarcadero",
+  "description": "Iconic street skateboarding spot in the Bilbao metropolitan area.",
+  "location": "Basauri, Bizkaia",
+  "category": "street",
+  "image": "/spots/emb.jpg",
+  "createdBy": {
+    "$oid": "6b0ca416657e28c69d1aac4f"
+  },
+  "__v": 0
+}]
