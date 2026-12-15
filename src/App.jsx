@@ -1,5 +1,7 @@
-import { useState, useEffect } from "react";
+    import { useState, useEffect } from "react";
 
+
+import { getSpots } from "./services/spotServices";
 import Header from "./componentes/Header/Header";
 import SearchBar from "./componentes/SearchBar/SearchBar";
 import Filters from "./componentes/Filters/Filters";
@@ -25,7 +27,28 @@ function App() {
         localStorage.setItem("favorites", JSON.stringify(favorites));
     }, [favorites]);
 
-    const types = [...new Set(spots.map((spot) => spot.type))];
+    const types = [...new Set(spots.map((spot) => spot.category))];
+
+const filteredSpots = spots.filter((spot) => {
+    const matchesSearch = spot.name.toLowerCase().includes(search.toLowerCase());
+
+    const matchesCategory = filter === "" || spot.category === filter;
+
+    return matchesSearch && matchesCategory;
+});
+useEffect(() => {
+    async function loadSpots() {
+        try {
+            const data = await getSpots();
+            setSpots(data);
+        } catch (error) {
+            console.error("Error loading spots:", error);
+        }
+    }
+
+    loadSpots();
+}, []);
+
 
     function toggleFavorite(spot) {
         setFavorites((previousFavorites) => {
@@ -59,7 +82,7 @@ function App() {
             />
 
             <SpotList
-                spots={spots}
+                spots={filteredSpots}
                 favorites={favorites}
                 onToggleFavorite={toggleFavorite}
             />

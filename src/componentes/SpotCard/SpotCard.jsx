@@ -25,7 +25,7 @@ function SpotCard({ spot, isFavorite, onToggleFavorite }) {
 
             <div className="spot-info">
                 <h2>{spot.name}</h2>
-                <span>{spot.type}</span>
+                <span>{spot.category}</span>
                 <p>{spot.description}</p>
             </div>
 
